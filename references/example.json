@@ -1,0 +1,53 @@
+{
+  "title": "Cuaderno de taller",
+  "blocks": [
+    {"kind":"title","text":"Cuaderno de taller"},
+    {"kind":"h","text":"¿Está a escuadra el marco?"},
+    {"kind":"p","text":"Tomo la esquina A como origen. Mido 80 cm hasta B en un lado y 60 cm hasta C en el otro. Después mido la distancia entre las dos marcas."},
+    {"kind":"figure","height":86,"ops":[
+      ["line",24,72,104,72,{"length":80,"stroke":0.39}],
+      ["line",24,72,24,12,{"length":60,"stroke":0.38}],
+      ["line",24,12,104,72,{"length":100,"ink":"green","stroke":0.39}],
+      ["path",[[24,66.5],[29.5,66.5],[29.5,72]],{"ink":"pencil"}],
+      ["dot",24,72],["dot",104,72],["dot",24,12],
+      ["text",17,78,"A"],["text",107,75,"B"],["text",17,12,"C"],
+      ["text",57,81,"80 cm"],["text",2,43,"60 cm"],
+      ["text",69,39,"100 cm",{"ink":"green","tilt":0.22}],
+      ["math",122,16,"E = 1 : 10",{"ink":"red"}],
+      ["line",123,56,143,56,{"length":20}],
+      ["line",123,54,123,58],["line",143,54,143,58],
+      ["text",122,51,"20 cm",{"size":1.95}],
+      ["text",115,65,"en el papel, 2 cm",{"size":1.86,"ink":"pencil","tilt":-0.048}]
+    ]},
+    {"kind":"eq","text":"BC = %{80² + 60²} = %{10000} = 100 cm","under":"red"},
+    {"kind":"table","rules":"stub","widths":[45,48,54],"rows":[["Lado","En el marco","En el dibujo"],["AB","80 cm","8 cm"],["AC","60 cm","6 cm"],["BC","100 cm","10 cm"]]},
+    {"kind":"note","text":"Con la cinta bien tensa, la diagonal mide un metro."},
+    {"kind":"p","text":"Se cumple el teorema de Pitágoras. El ángulo en A es recto."},
+    {"kind":"page"},
+    {"kind":"h","text":"Periodo de un péndulo"},
+    {"kind":"p","text":"Cuelgo una esfera de un hilo. La separo un poco de la vertical y la suelto sin darle impulso."},
+    {"kind":"figure","height":78,"ops":[
+      ["line",24,8,56,8,{"stroke":0.41}],
+      ["line",25,8,28,4.6],["line",29,8,32,4.5],["line",33,8,36.1,4.1],["line",37.4,8,40.5,4.8],
+      ["line",42,8,45.2,4.6],["line",46.6,8,49.5,4.2],["line",51,8,54,4.4],
+      ["dash",40,9,40,70,{"ink":"pencil"}],
+      ["arc",40,8,60,-107,-72,{"ink":"pencil","stroke":0.25}],
+      ["line",40,8,56.53824,65.6757,{"stroke":0.39,"length":60}],
+      ["arc",40,8,23,-90,-74,{"ink":"red"}],
+      ["dot",40,8,0.68],
+      ["circle",56.53824,65.6757,4.25,{"stroke":0.37}],
+      ["dot",56.53824,65.6757,0.38,{"ink":"pencil"}],
+      ["math",41.5,39,"θ",{"ink":"red","size":1.93}],
+      ["text",52,37,"L",{"size":2.44}],
+      ["text",76,19,"Mido L hasta el centro de la esfera.",{"width":88,"tilt":0.015}],
+      ["text",85,39,"Empiezo a contar cuando pasa",{"ink":"pencil","size":2.02,"tilt":-0.037}],
+      ["text",85,48,"por la vertical hacia la izquierda.",{"ink":"pencil","size":2.02,"tilt":-0.032}],
+      ["arrow",46,74,34,74,{"ink":"green","fill":true}],
+      ["math",82,68,"T = @{t}{10}",{"size":2.2}]
+    ]},
+    {"kind":"p","text":"Cronometro diez oscilaciones completas. Repito la prueba tres veces sin cambiar la longitud del hilo."},
+    {"kind":"table","rules":"stub","widths":[36,65,41],"rows":[["Prueba","Tiempo total (s)","T (s)"],["A","19,90","1,990"],["B","20,10","2,010"],["C","20,00","2,000"]]},
+    {"kind":"eq","text":"T_{medio} = @{1,990 + 2,010 + 2,000}{3} = 2,000 s","under":"red"},
+    {"kind":"note","text":"Entre el menor y el mayor periodo solo hay 0,020 s."}
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handwritten PDF"
+  short_description: "Turn documents into natural pen-and-paper PDF notes"
+  default_prompt: "Use $handwritten-pdf to turn this document into a PDF that looks like scanned handwritten notes. Preserve the wording, numbers, and diagrams."

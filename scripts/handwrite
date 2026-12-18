@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+d=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ -n "${HANDWRITE_PYTHON:-}" ]; then
+  exec "$HANDWRITE_PYTHON" -B -I "$d/handwrite.py" "$@"
+fi
+for py in "$d/../.venv/bin/python" "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python" python3 python; do
+  if "$py" -B -I -c 'import sys,reportlab,PIL,pypdf; assert sys.version_info >= (3,10)' >/dev/null 2>&1; then
+    exec "$py" -B -I "$d/handwrite.py" "$@"
+  fi
+done
+echo 'Use Python 3.10+ with ReportLab, Pillow and pypdf. Set HANDWRITE_PYTHON to the interpreter path.' >&2
+exit 1

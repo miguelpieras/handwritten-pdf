@@ -1,0 +1,5 @@
+Pillow>=10
+reportlab>=4.2
+pypdf>=5
+pdfplumber>=0.11.5
+python-pptx>=1.0
