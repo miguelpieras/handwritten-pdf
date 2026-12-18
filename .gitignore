@@ -19,6 +19,7 @@ proofs/
 output/
 *.pdf
 !examples/workshop.pdf
+!examples/workshop-before.pdf
 *.docx
 *.doc
 *.rtf
@@ -29,6 +30,7 @@ output/
 *.tif
 *.tiff
 *.png
+!examples/before-after.png
 *.jpg
 *.jpeg
 !examples/*.jpg
@@ -38,3 +40,4 @@ output/
 *.json
 !assets/*.json
 !references/example.json
+!references/ladder.json
