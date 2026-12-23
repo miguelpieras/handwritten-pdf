@@ -79,4 +79,6 @@ The default is blue ink on plain A4 paper at 320 dpi. Use `--dpi 140` for a draf
 - Keep source documents and proof images private. The `work/` folder is excluded from Git.
 - Run the local tests with `.venv/bin/python -m unittest discover -s tests -v`.
 
-The renderer uses adapted UNIPEN and PluColl pen data. See [dataset credits and license](ATTRIBUTION.md).
+## License
+
+The code has the [MIT license](LICENSE). The pen data in [assets](assets) is adapted from UNIPEN and PluColl and stays under CC BY 4.0. Keep the [dataset credits](ATTRIBUTION.md) when you share it.
