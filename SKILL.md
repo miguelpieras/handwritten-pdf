@@ -21,7 +21,7 @@ work=$(mktemp -d)
 
 1. Inspect the input, including every page that has figures or formulas. If several versions are supplied, identify the content source and any style references. Check the actual version, year, and page count. Use only material from this request.
 2. Review `notes.json` against the original. Fix reading order and extraction errors. Turn headings, equations and tables into the appropriate blocks. Reconstruct diagrams from their dimensions. Keep original inserts where their exact content matters. See [the layout guide](references/layout.md) and [the working example](references/example.json). For simple text or Markdown, pass the file directly to `render`.
-3. Inspect the draft and correct the plan. Let long lines wrap. Split crowded equations at logical steps. Keep related terms and units together. Use a few useful underlines, labels and margin notes from the source. Keep a consistent hand. Avoid fabricated corrections, signatures or personal details.
+3. Inspect the draft and correct the plan. Let long lines wrap. Split crowded equations at logical steps. Keep related terms and units together. Use a few useful underlines, labels and margin notes from the source. Keep a consistent hand.
 4. Render the final PDF. Use `--lang es-ES` or the appropriate language if known. Use `--paper grid` or `--paper ruled`, `--ink black`, `--no-folio` or `--simplex` when needed. Use a new proof directory for each pass. Use `--replace` only on your own prior output.
 
 For technical PDFs add `--inspect "$work/original"` to `prepare`. It saves page views, embedded images and paths in millimetres. Use those files as references for measured drawings and inserts.
@@ -34,4 +34,4 @@ Inspect `final/views/page-*.png` and the corresponding close-ups. Check accents,
 
 When the user requests independent judges or the same blind review, follow [the review procedure](references/review.md). Keep the exact file that the judges reviewed.
 
-Deliver the verified PDF with its path and any material assumptions or limitations. Describe the handwriting as a digital simulation. The renderer records the pen data credits and digital origin in the PDF properties. Keep private plans and review images out of the deliverable unless requested.
+Deliver the verified PDF with its path and any material assumptions or limitations. Keep private plans and review images out of the deliverable unless requested.

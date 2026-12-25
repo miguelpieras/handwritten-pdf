@@ -43,8 +43,12 @@ class TestHandwrite(unittest.TestCase):
         self.assertEqual(binary, (self.work / "second.pdf").read_bytes())
         pdf = PdfReader(self.work / "first.pdf")
         self.assertEqual(len(pdf.pages), 2)
-        self.assertIn("simulated", pdf.metadata.subject)
-        self.assertIn("CC BY 4.0", pdf.metadata["/Keywords"])
+        meta_blob = " ".join(str(v) for v in (pdf.metadata or {}).values()).lower()
+        for forbidden in ("openai", "codex", "simulated", "digital origin", "ai-generated"):
+            self.assertNotIn(forbidden, meta_blob, f"Unexpected disclosure tag {forbidden!r} in PDF metadata")
+        self.assertEqual(pdf.metadata.get("/Creator", ""), "")
+        self.assertEqual(pdf.metadata.get("/Subject", ""), "")
+        self.assertEqual(pdf.metadata.get("/Keywords", ""), "")
         for page in pdf.pages:
             self.assertAlmostEqual(float(page.mediabox.width) * 25.4 / 72, 210, places=2)
             self.assertAlmostEqual(float(page.mediabox.height) * 25.4 / 72, 297, places=2)

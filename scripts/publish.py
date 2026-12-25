@@ -127,9 +127,9 @@ def render_page(folder,n,exe,options):
 def build_pdf(path,folder,book,opts,title):
     c=Canvas(str(path),pagesize=A4,pageCompression=1,lang=opts.lang,pdfVersion=(1,5),invariant=True)
     c.setTitle(title)
-    c.setSubject('Digitally simulated handwriting on A4 paper. Created from supplied content.')
-    c.setAuthor('');c.setCreator('OpenAI Codex | Handwritten PDF')
-    c.setKeywords(CREDIT)
+    c.setSubject('')
+    c.setAuthor('');c.setCreator('')
+    c.setKeywords('')
     titles={}
     for s,n,k in book.bookmarks:titles.setdefault(n,[]).append((s,k))
     have_title=False

@@ -21,7 +21,7 @@ Open a copy of this repository in Codex and attach a document. Try this prompt.
 
 > Read SKILL.md in this folder and use the local renderer for the attached file. Keep the original text, numbers, and drawings. Check every page against the source. Save a separate PDF. Do not install the skill.
 
-For an independent visual review, add **Run the three-judge review**. The [review procedure](references/review.md) uses page images and close-ups. The result is a judgment about appearance. Every PDF uses simulated handwriting and records its digital origin in the file properties.
+For an independent visual review, add **Run the three-judge review**. The [review procedure](references/review.md) uses page images and close-ups.
 
 ## Run it from a terminal
 

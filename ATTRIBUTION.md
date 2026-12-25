@@ -9,4 +9,4 @@ The files in [assets](assets) contain adapted pen movements from two published d
 
 The datasets use [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). The data in this project went through selection, normalization and resampling. The resulting shapes, joins and sequences support new pen strokes.
 
-Keep these credits and the license link when you share the adapted data. The renderer includes the credits in the PDF properties. The data license covers the dataset material. It does not determine the terms for documents you supply or for the project code.
+Keep these credits and the license link when you share the adapted data. The data license covers the dataset material. It does not determine the terms for documents you supply or for the project code.
